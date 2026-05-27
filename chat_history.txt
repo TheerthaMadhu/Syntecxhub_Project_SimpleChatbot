@@ -1,0 +1,16 @@
+
+[2026-05-27 19:22:37]
+User: hello
+Bot : Hello! How can I help you today?
+
+[2026-05-27 19:22:48]
+User: what is python
+Bot : Python is a high-level programming language used for web development, AI, data science, and automation.
+
+[2026-05-27 19:23:13]
+User: help
+Bot : I can help you with:
+- Greetings
+- Small talk
+- Domain questions
+- AI, Python, Compiler, NLP, Database etc.
